@@ -7,8 +7,7 @@
 
 # Terraform working directories and generated files
 .terraform/
-*.tfstate
-*.tfstate.*
+*.tfstate*
 *.tfplan
 *.tfplan.*
 crash.log
