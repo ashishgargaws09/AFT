@@ -8,7 +8,7 @@ terraform {
 }
 
 provider "aws" {
-  region = "ap-south-1"
+  region = "us-east-1"
   # If using a named AWS CLI profile instead of [default], uncomment below:
   # profile = "your-profile-name"
 }
